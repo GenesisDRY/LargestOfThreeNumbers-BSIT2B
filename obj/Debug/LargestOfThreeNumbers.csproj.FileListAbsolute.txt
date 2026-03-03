@@ -1,0 +1,7 @@
+D:\PROJECT!!!!!!!!!!!!!!!!!!!\PRELIM\LargestOfThreeNumbers\LargestOfThreeNumbers\bin\Debug\LargestOfThreeNumbers.exe.config
+D:\PROJECT!!!!!!!!!!!!!!!!!!!\PRELIM\LargestOfThreeNumbers\LargestOfThreeNumbers\bin\Debug\LargestOfThreeNumbers.exe
+D:\PROJECT!!!!!!!!!!!!!!!!!!!\PRELIM\LargestOfThreeNumbers\LargestOfThreeNumbers\bin\Debug\LargestOfThreeNumbers.pdb
+D:\PROJECT!!!!!!!!!!!!!!!!!!!\PRELIM\LargestOfThreeNumbers\LargestOfThreeNumbers\obj\Debug\LargestOfThreeNumbers.csproj.AssemblyReference.cache
+D:\PROJECT!!!!!!!!!!!!!!!!!!!\PRELIM\LargestOfThreeNumbers\LargestOfThreeNumbers\obj\Debug\LargestOfThreeNumbers.csproj.CoreCompileInputs.cache
+D:\PROJECT!!!!!!!!!!!!!!!!!!!\PRELIM\LargestOfThreeNumbers\LargestOfThreeNumbers\obj\Debug\LargestOfThreeNumbers.exe
+D:\PROJECT!!!!!!!!!!!!!!!!!!!\PRELIM\LargestOfThreeNumbers\LargestOfThreeNumbers\obj\Debug\LargestOfThreeNumbers.pdb
